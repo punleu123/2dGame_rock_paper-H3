@@ -1,0 +1,29 @@
+# Unity generated files
+Library/
+Temp/
+Logs/
+UserSettings/
+obj/
+bin/
+
+# IDE
+.vscode/
+.idea/
+.vs/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Build outputs
+*.exe
+*.dll
+*.pdb
+
+# User-specific
+EditorBuildSettings.asset
+*.csproj
+*.sln.DotSettings
