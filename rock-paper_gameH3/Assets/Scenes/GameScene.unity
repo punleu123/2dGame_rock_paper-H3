@@ -1002,6 +1002,7 @@ GameObject:
   - component: {fileID: 7310540180639140051}
   - component: {fileID: 1338136613836774768}
   - component: {fileID: 3539483178882975011}
+  - component: {fileID: 8044705046275596889}
   m_Layer: 5
   m_Name: 1_Rock Button
   m_TagString: Untagged
@@ -1202,6 +1203,7 @@ GameObject:
   - component: {fileID: 2164269001093048948}
   - component: {fileID: 6071074453635161579}
   - component: {fileID: 9208193147456664532}
+  - component: {fileID: 9208193147456664533}
   m_Layer: 5
   m_Name: 3_Scissor Button
   m_TagString: Untagged
@@ -1532,6 +1534,27 @@ RectTransform:
   m_AnchoredPosition: {x: -500, y: -380}
   m_SizeDelta: {x: 300, y: 300}
   m_Pivot: {x: 0.5, y: 0.5}
+--- !u!95 &8044705046275596889
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 913447597218878041}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 89a245608002ed74a9e4979a07eed347, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!224 &8577954673984142971
 RectTransform:
   m_ObjectHideFlags: 0
@@ -1565,6 +1588,7 @@ GameObject:
   - component: {fileID: 8852486027781616978}
   - component: {fileID: 5544979298363410913}
   - component: {fileID: 943430394807597108}
+  - component: {fileID: 8852486027781616979}
   m_Layer: 5
   m_Name: 2_Paper Button
   m_TagString: Untagged
@@ -1580,6 +1604,27 @@ CanvasRenderer:
   m_PrefabAsset: {fileID: 0}
   m_GameObject: {fileID: 8835364158650970177}
   m_CullTransparentMesh: 1
+--- !u!95 &8852486027781616979
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 8835364158650970177}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 89a245608002ed74a9e4979a07eed347, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!114 &8961274654095642155
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -1704,6 +1749,27 @@ MonoBehaviour:
           m_StringArgument: 
           m_BoolArgument: 0
         m_CallState: 2
+--- !u!95 &9208193147456664533
+Animator:
+  serializedVersion: 5
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2412504163658024043}
+  m_Enabled: 1
+  m_Avatar: {fileID: 0}
+  m_Controller: {fileID: 9100000, guid: 89a245608002ed74a9e4979a07eed347, type: 2}
+  m_CullingMode: 0
+  m_UpdateMode: 0
+  m_ApplyRootMotion: 0
+  m_LinearVelocityBlending: 0
+  m_StabilizeFeet: 0
+  m_WarningMessage: 
+  m_HasTransformHierarchy: 1
+  m_AllowConstantClipSamplingOptimization: 1
+  m_KeepAnimatorStateOnDisable: 0
+  m_WriteDefaultValuesOnDisable: 0
 --- !u!1660057539 &9223372036854775807
 SceneRoots:
   m_ObjectHideFlags: 0
