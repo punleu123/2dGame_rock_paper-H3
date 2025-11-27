@@ -32,15 +32,10 @@ public class ButtonController : MonoBehaviour
         }
     }
 
-    IEnumerator PlayScaleAnimation()
+     IEnumerator PlayScaleAnimation()
     {
-        // Trigger Pressed state (scale animation)
-        animator.SetTrigger("Pressed");
-        
-        // Wait for scale animation to finish (0.5 seconds)
+        animator.SetBool("isPressed", true);
         yield return new WaitForSeconds(0.5f);
-        
-        // Trigger Normal state (back to rotation)
-        animator.SetTrigger("Normal");
+        animator.SetBool("isPressed", false);
     }
 }
